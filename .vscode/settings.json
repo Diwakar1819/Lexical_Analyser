@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^python -c \"from zipfile import ZipFile; from xml\\.etree import ElementTree as ET; p='/home/diwakar/Downloads/Lexical_Analyzer_Project_Brief\\.docx'; z=ZipFile\\(p\\); root=ET\\.fromstring\\(z\\.read\\('word/document\\.xml'\\)\\); ns=\\{'w':'http://schemas\\.openxmlformats\\.org/wordprocessingml/2006/main'\\}; print\\('\\\\\\\\n'\\.join\\(''\\.join\\(t\\.text or '' for t in para\\.findall\\('\\.//w:t',ns\\)\\) for para in root\\.findall\\('\\.//w:p',ns\\)\\)\\)\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
